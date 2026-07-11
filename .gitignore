@@ -1,0 +1,24 @@
+# Fichiers temporaires Microsoft Office
+~$*.xlsx
+~$*.xls
+~$*.docx
+~$*.doc
+~$*.pptx
+
+# Fichiers temporaires QGIS
+*.qgs~
+*.qgz~
+.qgis2/
+.qgis3/
+*-shm
+*-wal
+*.gpkg-journal
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
